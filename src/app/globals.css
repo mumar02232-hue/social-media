@@ -1,0 +1,222 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "~stream-chat-react/dist/css/v2/index.css";
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+  @apply bg-background custom-scrollbar-html;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer components {
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill,
+  textarea:-webkit-autofill:hover,
+  textarea:-webkit-autofill:focus,
+  select:-webkit-autofill,
+  select:-webkit-autofill:hover,
+  select:-webkit-autofill:focus {
+    transition: background-color calc(1 * 1e(1000e(1000e10000)))
+  }
+}
+
+@layer components {
+
+  .main-container {
+    @apply flex min-h-screen max-w-full flex-1 flex-col items-center;
+  }
+
+  .content-container {
+    @apply flex flex-1 flex-col items-center px-2 py-4;
+  }
+
+  .chat-container {
+    @apply flex flex-1 flex-col items-center;
+  }
+
+  .topbar {
+    @apply sticky top-0 z-30 hidden max-md:flex w-full items-center justify-between border-b border-b-slate-500 backdrop-blur-lg px-3 py-3;
+  }
+
+  .content-topbar {
+    @apply top-0 z-20 flex sticky max-md:hidden w-full items-center justify-between border-b border-b-slate-500 backdrop-blur-lg px-6 py-2;
+  }
+
+  .bottombar {
+    @apply sticky bottom-0 z-30 w-full border-t border-t-slate-500 p-2 backdrop-blur-lg xs:px-7 md:hidden;
+  }
+
+  .bottombar_container {
+    @apply flex items-center justify-between gap-3 xs:gap-5;
+  }
+
+  .bottombar_link {
+    @apply relative flex flex-col items-center gap-2 rounded-lg p-2 sm:flex-1 sm:px-2 sm:py-2.5 max-w-14;
+  }
+
+  .leftsidebar {
+    @apply sticky left-0 top-0 z-30 flex h-screen lg:w-60 flex-col justify-between overflow-auto border-r border-r-dark-4 py-5 max-md:hidden;
+  }
+
+  .leftsidebar_link {
+    @apply relative flex justify-center lg:justify-start gap-4 rounded-lg px-4 py-2;
+  }
+
+  .rightsidebar {
+    @apply sticky right-0 top-0 z-30 flex h-screen w-fit flex-col justify-between gap-12 overflow-auto border-l border-l-dark-4 px-4 py-1 max-xl:hidden;
+  }
+}
+
+@layer utilities {
+  .css-invert {
+    @apply invert-[50%] brightness-200;
+  }
+
+  /* Body Scrollbar Style */
+
+  .custom-scrollbar-html::-webkit-scrollbar {
+    @apply rounded-full w-2
+  }
+
+  .custom-scrollbar-html::-webkit-scrollbar-track {
+    @apply bg-transparent
+  }
+
+  .custom-scrollbar-html::-webkit-scrollbar-thumb {
+    @apply bg-primary/75 rounded-full
+  }
+
+  .custom-scrollbar-html::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary
+  }
+
+  /* Content Scrollbar Style */
+
+  .content-scrollbar::-webkit-scrollbar {
+    @apply w-1
+  }
+
+  .content-scrollbar::-webkit-scrollbar-button {
+    pointer-events: none
+  }
+
+  .content-scrollbar::-webkit-scrollbar-track {
+    @apply bg-transparent
+  }
+
+  .content-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-primary/75 rounded-full
+  }
+
+  .content-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary
+  }
+
+  /* LeftSidebar Scrollbar Style */
+
+  .custom-scrollbar::-webkit-scrollbar {
+    @apply w-1
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-transparent
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-primary/75 rounded-full
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary
+  }
+}
+
+:root {
+  --background: 271 100% 95%;
+  --foreground: 271 5% 0%;
+  --card: 271 50% 90%;
+  --card-foreground: 271 5% 10%;
+  --popover: 271 100% 95%;
+  --popover-foreground: 271 100% 0%;
+  --primary: 271 73% 49%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 271 30% 70%;
+  --secondary-foreground: 0 0% 0%;
+  --muted: 233 30% 85%;
+  --muted-foreground: 271 5% 35%;
+  --accent: 233 30% 80%;
+  --accent-foreground: 271 5% 10%;
+  --destructive: 0 100% 30%;
+  --destructive-foreground: 271 5% 90%;
+  --border: 271 30% 50%;
+  --input: 271 30% 18%;
+  --ring: 271 73% 49%;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: 271 50% 5%;
+  --foreground: 271 5% 90%;
+  --card: 271 50% 0%;
+  --card-foreground: 271 5% 90%;
+  --popover: 271 50% 5%;
+  --popover-foreground: 271 5% 90%;
+  --primary: 271 73% 49%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 271 30% 10%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 233 30% 15%;
+  --muted-foreground: 271 5% 60%;
+  --accent: 233 30% 15%;
+  --accent-foreground: 271 5% 90%;
+  --destructive: 0 100% 30%;
+  --destructive-foreground: 271 5% 90%;
+  --border: 271 30% 18%;
+  --input: 271 30% 18%;
+  --ring: 271 73% 49%;
+  --radius: 0.75rem;
+}
+
+.str-chat {
+  --str-chat__font-family: inherit;
+  --str-chat__primary-color: theme(colors.primary.DEFAULT);
+  --str-chat__on-primary-color: theme(colors.primary.foreground);
+  --str-chat__active-primary-color: theme(colors.primary.foreground);
+  --str-chat__primary-color-low-emphasis: color-mix(in hsl, hsl(var(--primary)) 10%, transparent);
+  --str-chat__background-color: theme(colors.background);
+  --str-chat__secondary-background-color: theme(colors.background);
+  --str-chat__message-textarea-background-color: theme(colors.background);
+  --str-chat__channel-preview-active-background-color: theme(colors.accent.DEFAULT);
+  --str-chat__channel-preview-hover-background-color: var(--str-chat__channel-preview-active-background-color);
+  --str-chat__secondary-surface-color: theme(colors.muted.DEFAULT);
+  --str-chat__own-message-bubble-color: theme(colors.primary.foreground);
+  --str-chat__primary-surface-color: theme(colors.primary.DEFAULT);
+  --str-chat__primary-surface-color-low-emphasis: var(--str-chat__primary-color-low-emphasis);
+  --str-chat__disabled-color: theme(colors.muted.DEFAULT);
+  --str-chat__cta-button-border-radius: var(--radius);
+  --str-chat__channel-list-border-inline-end: none;
+}
+
+.str-chat-channel-list {
+  border-right: none;
+}
+
+.str-chat__channel-list-react .str-chat__channel-list-messenger-react {
+  padding-bottom: 0;
+}
+
+.str-chat__channel-search-bar-button--exit-search {
+  display: none;
+}
